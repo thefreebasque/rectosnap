@@ -1,0 +1,18 @@
+data/cache/
+.venv/
+*.html
+__pycache__/
+open_issues.json
+hfroot.json
+helpwanted.json
+
+# Not redistributed: scroll data, results tiles and copies of scrollprize.org pages
+data/
+results/w062_crop/
+2026_open_problems.md
+data_datasets.md
+faq.md
+get_started.md
+prizes.md
+prizes_full.md
+winners.md
